@@ -1,0 +1,12 @@
+{
+  "name": "ex01-first-container",
+  "version": "1.0.0",
+  "description": "Simple node app for docker workshop",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
